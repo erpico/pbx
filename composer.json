@@ -28,7 +28,7 @@
         "php-http/message": "^1.11",
         "supervisorphp/supervisor": "^4.0",
         "mesilov/bitrix24-php-sdk": "^1.2",
-        "symfony/http-client": "^5.4",
+        "symfony/http-client": "^8.2",
         "ext-ftp": "*",
         "gladcodes/keygen": "^1.1",
         "symfony/options-resolver": "^5.4.11",
